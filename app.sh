@@ -1,2 +1,2 @@
 !/usr/bin/env bash
-echo "DevOps App v1"
+echo "Démarrage..."
