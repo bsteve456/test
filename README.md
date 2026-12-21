@@ -1,4 +1,4 @@
-# DevOps App – Équipe A
+# DevOps App – Équipe A et B
 
 # Installation
 
