@@ -1,3 +1,3 @@
 !/usr/bin/env bash
-# Auteur : équipe POE
+# Auteur : équipe POE v2
 echo "Démarrage..."
