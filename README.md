@@ -1,4 +1,4 @@
-# DevOps App
+# DevOps App – Équipe B
 
 # Installation
 
